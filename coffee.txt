@@ -1,0 +1,6 @@
+Latte
+Cappuccino
+Americano
+Espresso
+Mocha
+Flat White
